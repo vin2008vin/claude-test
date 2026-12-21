@@ -1,0 +1,9 @@
+Node.js application deployed.
+
+Service: {{ include "nodejs-app.fullname" . }}
+In-cluster URL: http://{{ include "nodejs-app.fullname" . }}.{{ .Release.Namespace }}.svc.cluster.local:{{ .Values.service.port }}
+
+For local access:
+  kubectl port-forward svc/{{ include "nodejs-app.fullname" . }} 8080:{{ .Values.service.port }}
+
+Then open http://localhost:8080
