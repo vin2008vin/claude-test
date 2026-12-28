@@ -1,7 +1,7 @@
 provider "aws" {
     region = "ap-south-1"
-    access_key = "hardcoded_access_key"
-    secret_key = "password"
+    access_key = "hardcodedaccesskey"
+    secret_key = "FlTLM9HGDJJDJSShQHihboyQxTYxBThhjghdrsrsawafdgfjgiuoikkjdwqxgfggg7GgiTIaScVuvyghy3l6VI0"
 }
 
 
